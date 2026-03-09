@@ -1,0 +1,24 @@
+# Root .gitignore for AI-LEGAL project
+
+# Node.js
+node_modules/
+dist/
+.netlify/
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment variables (Crucial for security)
+.env
+frontend/.env
+backend/.env
+
+# OS specific
+.DS_Store
+Thumbs.db
